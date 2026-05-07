@@ -25,3 +25,24 @@ button {  margin: 5px;  padding: 10px 15px;  border: none;  border-radius: 8px; 
     width: 90%;
   }
 }
+/* O desenho do copo (o contêiner) */
+#copo {
+    width: 100px;
+    height: 150px;
+    border: 4px solid #1565c0; /* Azul escuro combinando com seu texto */
+    border-radius: 0 0 20px 20px; /* Deixa o fundo arredondado */
+    margin: 20px auto; /* Centraliza na página */
+    position: relative;
+    overflow: hidden; /* Faz com que a água não saia do limite do copo */
+    background-color: rgba(255, 255, 255, 0.5); /* Um fundo branco semi-transparente para dar um efeito de vidro */
+}
+
+/* O líquido (a parte que vai se mexer) */
+#agua {
+    width: 100%;
+    height: 0%; /* Começa vazio */
+    background-color: #29b6f6; /* Azul claro da água */
+    position: absolute;
+    bottom: 0; /* Enche de baixo para cima */
+    transition: height 1s ease-in-out; /* O efeito suave da animação! */
+}
